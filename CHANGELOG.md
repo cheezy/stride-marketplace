@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.112.0] - 2026-12-01
+
+### Changed
+
+- **`stride` pinned to 1.89.0.** The hook router now refuses, before anything is sent, a lifecycle curl it cannot read (D473) and a command that holds two or more lifecycle calls (D481). Both used to run with their hooks skipped and their diffs lost. `curl --json` and bundled short options such as `-sSd @p` are read as value-taking and now route (D478). `check-ps1-compat.ps1 -Path` no longer walks the whole disk (D483). Both hook suites print per-group timings, and `STRIDE_TEST_SKIP_SLOW=1` skips the slow groups for iteration runs; the release gate never sets it (W2260).
+
 ## [1.111.0] - 2026-11-18
 
 ### Changed
