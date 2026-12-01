@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.113.0] - 2026-12-01
+
+### Changed
+
+- **`stride-exploratory-testing` pinned to 0.6.0.** `/explore` now asks an optional fifth question for known issues (default *None*) and hands them to every explorer session as one `KNOWN_ISSUES:` block, so an already-known failure is no longer reported as a new bug (W2504). Entries are treated as untrusted data, redacted, and quoted out when they imitate a safety line. The explorer's matching rule and output contract are unchanged, so `stride` 1.89.0 still pairs with it unchanged. The catalog `description` is unchanged.
+
 ## [1.112.0] - 2026-12-01
 
 ### Changed
