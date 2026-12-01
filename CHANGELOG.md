@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.114.0] - 2026-12-01
+
+### Changed
+
+- **`stride-security-review` pinned to 2.8.0.** The reproduction probe's Linux `bwrap` box now binds only the system directories (`/usr`, `/bin`, `/sbin`, the `/lib` directories, `/etc`) and remounts its root read-only, instead of binding the whole host root, so a pathname Unix socket or file under `/srv`, `/opt` or another home directory is no longer reachable from a probe snippet (W2385). A tool installed outside those directories does not start in the box, and the agent grades by reading. The box was run on Linux for the first time, on GitHub's x86-64 and arm64 Ubuntu 24.04 runners, by a new `linux-probe` workflow that also breaks it against the old whole-root box and a writable root.
+
 ## [1.113.0] - 2026-12-01
 
 ### Changed
