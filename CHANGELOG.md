@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.115.0] - 2026-12-01
+
+### Changed
+
+- **Every plugin entry names its author.** Each of the six catalog entries now carries the same `author` object as the plugin's own `plugin.json` (Jeff Morgan). The entries had none, so a marketplace browser, which reads the catalog before a plugin is installed, showed each plugin as coming from an unknown developer. No plugin version changes.
+
 ## [1.114.0] - 2026-12-01
 
 ### Changed

@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Stride task management skills for AI agents",
-    "version": "1.114.0"
+    "version": "1.115.0"
   },
   "plugins": [
     {
@@ -16,6 +16,11 @@
         "url": "https://github.com/cheezy/stride.git"
       },
       "description": "Drive the full Stride kanban task lifecycle from Claude Code: claim, explore, implement, review and complete tasks with automatic lifecycle hooks, and create, enrich and decompose goals and tasks. Release history is in the plugin's CHANGELOG.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "1.89.0",
       "strict": true
     },
@@ -26,6 +31,11 @@
         "url": "https://github.com/cheezy/stride-security-review.git"
       },
       "description": "AI-powered security review of code changes via /stride-security-review:security-review: diff or full-repo scans, framework rule packs for web, mobile and CI/CD, SARIF output and severity gating for CI, and a considerations mode that checks a task's security_considerations were mitigated.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "2.8.0",
       "strict": true
     },
@@ -36,6 +46,11 @@
         "url": "https://github.com/cheezy/stride-ideation.git"
       },
       "description": "Turn a fuzzy idea into shipped Stride tasks via two slash commands \u2014 /ideate drives an interactive, profile-aware question loop that hard-gates seven requirements sections into a committed markdown doc, and /stridify decomposes that doc into Stride goals and tasks via the batch API.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "0.12.1",
       "strict": true
     },
@@ -46,6 +61,11 @@
         "url": "https://github.com/cheezy/stride-lite.git"
       },
       "description": "Lightweight companion to Stride that writes Stride-shaped goal and task markdown documents to disk from a prompt and an optional requirements directory. No API calls, no kanban setup, no auth files.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "0.17.0",
       "strict": true
     },
@@ -56,6 +76,11 @@
         "url": "https://github.com/cheezy/launchdarkly.git"
       },
       "description": "Generate correct, testable and removable LaunchDarkly feature-flag code for the Java server SDK and the TypeScript SDKs (Node server, browser, React), with scaffolding and flag-removal commands and an anti-pattern review agent.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "0.3.0",
       "strict": true
     },
@@ -66,6 +91,11 @@
         "url": "https://github.com/cheezy/stride-exploratory-testing.git"
       },
       "description": "Charter-based exploratory testing in Claude Code: plan charters, run budgeted sessions against a running app under an absolute safety boundary, judge results with oracles, and capture findings as a session sheet and debrief.",
+      "author": {
+        "name": "Jeff Morgan",
+        "email": "cheezy@letstango.ca",
+        "url": "https://github.com/cheezy"
+      },
       "version": "0.6.0",
       "strict": true
     }
