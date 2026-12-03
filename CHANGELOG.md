@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.116.0] - 2026-12-03
+
+### Changed
+
+- **`stride` pinned to 1.90.0: continuous mode.** `/stride:work-continuously`, the user's plain words, or `STRIDE_CONTINUOUS=1` keep the workflow loop running. When the Ready column is empty or a completed task is waiting for review, the agent waits with `hooks/stride-wait.sh` (or `.ps1`), which polls without spending model turns, then claims the next task, acts on an approval, or reworks a task that was sent back (W3000-W3003). The stop gate permits a turn end while the loop is waiting (terminal state 5). The port canon gains three entries, `continuous-mode-opt-in`, `wait-script-contract` and `continuous-waiting-state`, and `docs/PORTING-continuous-mode.md` lists what each port changes (W3004).
+
 ## [1.115.0] - 2026-12-01
 
 ### Changed

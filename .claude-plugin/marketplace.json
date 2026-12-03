@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Stride task management skills for AI agents",
-    "version": "1.115.0"
+    "version": "1.116.0"
   },
   "plugins": [
     {
@@ -21,7 +21,7 @@
         "email": "cheezy@letstango.ca",
         "url": "https://github.com/cheezy"
       },
-      "version": "1.89.0",
+      "version": "1.90.0",
       "strict": true
     },
     {
