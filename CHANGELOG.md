@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.117.0] - 2026-12-03
+
+### Changed
+
+- **`stride` pinned to 1.91.0: the wait script long-polls.** In `ready` mode `hooks/stride-wait.sh` and `.ps1` request `GET /api/tasks/next?wait=N` (`STRIDE_WAIT_LONG_POLL_S`, default 50, 0 turns it off) and poll again at once after an answer the server held, so continuous mode picks up a newly Ready task within seconds instead of up to 60 s later. An older server sends no `x-stride-wait` header and the 60 s interval applies as before; 429, 5xx and transport errors back off as before, and `review` mode is unchanged (W3011). `docs/PORTING-continuous-mode.md` § 4e describes the change for the ports.
+
 ## [1.116.0] - 2026-12-03
 
 ### Changed
