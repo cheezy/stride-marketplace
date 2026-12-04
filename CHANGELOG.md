@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.118.0] - 2026-12-03
+
+### Fixed
+
+- **`stride` pinned to 1.91.1: the wait script no longer spins when no hold was requested.** `hooks/stride-wait.sh` and `.ps1` skipped the interval after any "nothing yet" answer that carried `x-stride-wait: 1` and lasted at least half of the requested wait. With `STRIDE_WAIT_LONG_POLL_S=0`, or in `review` mode, half of the wait is 0, so every such answer skipped the interval and the loop polled without pausing. Both scripts now skip the interval only when the poll sent `wait=N` with `N` above 0, as the five ports already do (W3018).
+
 ## [1.117.0] - 2026-12-03
 
 ### Changed
