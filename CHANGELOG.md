@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.119.0] - 2026-12-05
+
+### Changed
+
+- **`stride` pinned to 1.92.0: a completion the server would refuse is refused before `after_doing` runs** (D484). A `/complete` refused with a 422 has already run `after_doing`, which often commits, so each retry landed on a new commit. PreToolUse now reads the `-d @file` payload and checks the `explorer_result`/`reviewer_result` skip `reason` and each `workflow_steps` entry's `name`, `duration_ms`, `reason` and `reason_code` against the server's lists, refusing with exit 2 and naming the fields, never a value. Both hook halves carry it. The README row and the `stride` section gain the v1.92.0 clause.
+
 ## [1.118.0] - 2026-12-03
 
 ### Fixed
