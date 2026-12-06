@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.122.0] - 2026-12-06
+
+### Changed
+
+- **`stride-ideation` pinned to 0.13.0: the stridify approval is bound to the batch it showed** (W2450). Step 8.5a prints the SHA-256 of the previewed batch bytes, also under `--yes`, and `lib/ship.sh` now requires `--expect-sha256`, snapshots the batch, and refuses a changed or empty batch with nothing sent. The `stride-ideation` table row and prose section are synced to the pin.
+
 ## [1.121.0] - 2026-12-06
 
 ### Changed
