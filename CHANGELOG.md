@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.120.0] - 2026-12-06
+
+### Changed
+
+- **`stride` pinned to 1.93.0: a task that needs no review sends no diff** (W2993). When the claim records `needs_review` false for the task being completed, both hook halves capture nothing, write no `.stride-changed-files.json` and make no `PUT /changed_files`; an absent flag still uploads, so an older server is unaffected. After a 2xx upload the snapshot file is deleted. The README row and the `stride` section gain the v1.93.0 clause.
+
 ## [1.119.0] - 2026-12-05
 
 ### Changed
