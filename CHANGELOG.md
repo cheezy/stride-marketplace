@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.121.0] - 2026-12-06
+
+### Changed
+
+- **`stride` pinned to 1.94.0: an empty completion payload file is left for the server** (W3028). The D484 completion-payload guard no longer refuses a `-d @file` payload whose file is empty or blank-only; it is judged by the server, as a missing file is. A non-empty file that is not a JSON object is still refused. The README row and the `stride` section gain the v1.94.0 clause.
+
 ## [1.120.0] - 2026-12-06
 
 ### Changed
