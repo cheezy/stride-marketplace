@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.123.0] - 2026-12-16
+
+### Changed
+
+- **`stride` pinned to 1.95.0: a claim heartbeat** (W3188, W3189). While a task is claimed the hooks post a heartbeat at most once a minute, which extends the claim; long hook sections heartbeat between commands; and a `409` for a released, expired or taken claim tells the agent once to stop. `STRIDE_LIVE_REPORTING=0` or `live_reporting: off` turns it off. The README row and the `stride` section gain the v1.95.0 clause.
+
 ## [1.122.0] - 2026-12-06
 
 ### Changed
