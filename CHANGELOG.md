@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.124.0] - 2026-12-17
+
+### Changed
+
+- **`stride` pinned to 1.96.0: a session signal between tasks** (W3261). While no task is claimed the hooks post a session signal at most once a minute, named only by the SHA-256 of the session id, so the board shows a session as Working, between tasks, while it runs `after_review` or `after_goal` or looks for its next task. A `404` from an older server stops it for that project, and `STRIDE_LIVE_REPORTING=0` or `live_reporting: off` turns it off. The README row and the `stride` section gain the v1.96.0 clause.
+
 ## [1.123.0] - 2026-12-16
 
 ### Changed
