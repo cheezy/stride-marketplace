@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.126.0] - 2026-12-18
+
+### Changed
+
+- **`stride` pinned to 1.98.0: a session skip list, a dirty-tree check and a Stop gate that honours both** (W3323, W3324, W3325, D504). In continuous mode a task the loop cannot finish is skipped for the session, its claim released and its edits stashed, and the loop goes on; discovery and the ready wait send the list as `exclude=`. A dirty work tree skips a task before dispatch. The Stop gate permits a stop while a task runner is running and never names a skipped task. The dispatcher's confirmation reads use `| tee`, which the curl guard allows. The README row and the `stride` section gain the v1.98.0 clause.
+
 ## [1.125.0] - 2026-12-18
 
 ### Changed
