@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.127.0] - 2026-12-18
+
+### Changed
+
+- **`stride` pinned to 1.99.0: hook outcomes** (W3280). While a task is claimed, the hooks report `after_doing`, and the `before_review` of a task that waits in Review, as `started`, `finished`, `failed` or `timed_out` outcomes with an attempt number, so the Agents page shows a failing hook on the live card. No hook output is sent, and the posts share one 2-second budget. The README row gains the v1.99.0 clause and its version column, left at 1.97.0 by the last release, now reads 1.99.0; the `stride` section gains a Hook outcomes paragraph.
+
 ## [1.126.0] - 2026-12-18
 
 ### Changed
