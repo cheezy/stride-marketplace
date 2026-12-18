@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.125.0] - 2026-12-18
+
+### Changed
+
+- **`stride` pinned to 1.97.0: step events** (W3273, W3274). The hooks post `claim`, `complete`, skipped-step and explorer/planner/reviewer dispatch events to the task's activity endpoint, so the Agents page shows each live card's current step and time in it, and a `stride:task-runner` claims under its dispatcher's name. A subagent's prompt is never read or sent. `STRIDE_LIVE_REPORTING=0` or `live_reporting: off` turns it off. The README row and the `stride` section gain the v1.97.0 clause.
+
 ## [1.124.0] - 2026-12-17
 
 ### Changed
