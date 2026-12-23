@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.129.0] - 2026-12-23
+
+### Changed
+
+- **`stride` pinned to 1.100.1 and `stride-exploratory-testing` to 0.7.1: gaps closed in the edge-case rule** (W3346). In `stride`, a skipped test no longer covers an edge case, and in a task with only manual tests a `Boundary` or `Null / empty` matrix row is waived only when the change has no such condition. In `stride-exploratory-testing`, the chartering skill and the example charters no longer send a code change's edges to a session, and the charter-generator leaves out an edge case it thinks of itself. Both README rows gain their version, and the v1.100.0 and v0.7.0 paragraphs a sentence each.
+
 ## [1.128.0] - 2026-12-23
 
 ### Changed
