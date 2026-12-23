@@ -29,6 +29,13 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.128.0] - 2026-12-23
+
+### Changed
+
+- **`stride` pinned to 1.100.0 and `stride-exploratory-testing` to 0.7.0: edge cases are unit tests, never exploratory sessions** (W3346, W3347, W3357). `stride` runs Step 5.5 only for a task with manual tests and requires a unit test for every edge case; the `stride-exploratory-testing` charter-generator charters no edge case and drops its `edge_cases_covered` output field. Upgrade the two together: `stride` 1.87.0 to 1.99.0 chart edge cases by hand when that field is missing. Both README rows gain their clause and version, and both sections a paragraph. The `stride` section's v1.87.0 line on charters no longer says edge cases become charters; the v0.5.0 paragraph stays as history, and the v0.7.0 one withdraws that part of it.
+- **The `stride-exploratory-testing` section gains its v0.6.0 paragraph.** Its table row had the v0.6.0 clause, but the prose section stopped at v0.5.0.
+
 ## [1.127.0] - 2026-12-18
 
 ### Changed
