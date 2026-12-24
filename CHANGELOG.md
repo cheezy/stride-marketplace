@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.130.0] - 2026-12-23
+
+### Changed
+
+- **`stride` pinned to 1.101.0 and `stride-lite` to 0.18.0: add a task to an existing goal** (W3313, W3319). `stride` documents `task.parent_goal`, which creates a work task or defect inside an open goal, and its goal and decomposition skills fill a goal that already exists instead of creating a second one. `stride-lite` says how whoever submits a task file uses the same field, and runs a second review only when the first one earned it. Both README rows gain their clause and version, and both sections a paragraph.
+
 ## [1.129.0] - 2026-12-23
 
 ### Changed
