@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.131.0] - 2026-12-24
+
+### Changed
+
+- **`stride` pinned to 1.101.1: a claim keeps its claim id when the claim command prints other text** (D511). The claim hook takes the claim reply out of whatever the command printed, so the claim still gets its heartbeats, step events and task file, and it prints a one-line warning with the repair when it could not save an id. `stride-hook.ps1` does the same, and `stride-claiming-tasks` says the claim command prints nothing but the reply. The README row gains the version, and the claim heartbeat paragraph two sentences.
+
 ## [1.130.0] - 2026-12-23
 
 ### Changed
