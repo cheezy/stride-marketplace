@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.132.0] - 2026-12-26
+
+### Changed
+
+- **`stride` pinned to 1.102.0: the board shows when an agent waits for its user** (W3378). While a task is claimed, a permission prompt or a question sends a waiting signal to the task's activity route, and the signal ends when the agent goes on. It carries no prompt text, command or tool name, and the heartbeat's opt-outs turn it off. A server without the feature refuses it, and the plugin then stops sending it for that claim. The README row gains the version and a clause, and the prose a waiting signal paragraph.
+
 ## [1.131.0] - 2026-12-24
 
 ### Changed
