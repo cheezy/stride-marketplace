@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.133.0] - 2026-12-28
+
+### Security
+
+- **`stride` pinned to 1.103.0: the board token, the diff and the project folder are protected** (D599, D600). The address and token come only from `.stride_auth.md`, plain `http` is refused except on your own computer, and the credentials file is never in the uploaded diff. The hooks no longer write through links in a project folder or run anything from `.stride-env-cache` as shell code. A project with no `.stride_auth.md`, a server reached over plain `http` at another address, and a `.stride` folder that is itself a link no longer get diffs uploaded: see the plugin's changelog.
+
 ## [1.132.0] - 2026-12-26
 
 ### Changed
