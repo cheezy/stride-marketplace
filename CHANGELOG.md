@@ -29,6 +29,12 @@ Why accepted rather than backfilled:
 
 The audit also found **zero** GitHub releases without a matching tag, so the record is incomplete in only this one direction.
 
+## [1.134.0] - 2026-12-29
+
+### Changed
+
+- **`stride` pinned to 1.104.0: "Waiting for you" also shows when the agent ends its turn while it holds a task** (W3405), for example after a question in plain text. Restart running sessions after you update, because a session keeps the hooks it loaded.
+
 ## [1.133.0] - 2026-12-28
 
 ### Security
